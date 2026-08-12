@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b07edebf2672cff4d8e09c9a9160268d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 225148
+  packageName: RPG Tiny Hero Duo PBR Polyart
+  packageVersion: 2.0
+  assetPath: Assets/RPG Tiny Hero Duo/Animator/RootMotion.controller
+  uploadId: 521528
